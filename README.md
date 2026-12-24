@@ -18,9 +18,11 @@ Construo sistemas ponta a ponta, da regra de negócio ao software em produção,
 
 ### Sinpete, UFAL (contratado)
 
-Fui contratado para construir a plataforma do Sinpete, da Universidade Federal de Alagoas, e hoje ela opera em produção: inscrições, avaliação de propostas, credenciamento e certificação. Na edição de 2026, números publicados pela UFAL: **7.517 usuários cadastrados** e **9.166 inscrições processadas em 12 chamadas**.
+Fui contratado para construir a plataforma do Sinpete, da Universidade Federal de Alagoas, e ela opera em produção desde 2024: inscrições, avaliação de propostas às cegas por barema, recursos, credenciamento por QR e certificação. Código em Next.js, Prisma e PostgreSQL, com cinco níveis de acesso.
 
-Trabalhei da regra de negócio ao código. Levantei com a equipe como o evento funciona na prática, defini o critério de credenciamento (até dois segundos por pessoa, no celular da equipe) e implementei o check-in por QR. [Demo sem login](https://www.portifolio-alan.tech/)
+Na edição de 2026: **7.517 usuários cadastrados**, **9.166 inscrições em 12 chamadas**, **1.419 trabalhos submetidos com 2.815 avaliações** e **6.662 check-ins por QR**. O credenciamento foi pensado para o celular da equipe, com até dois segundos por pessoa.
+
+[Resultados publicados pela UFAL](https://noticias.ufal.br/transparencia/noticias/2026/11/sinpete-nacional-2026-quase-6-mil-estudantes-visitaram-a-ufal-nos-dias-do-evento) · [Demo sem login e detalhes](https://www.portifolio-alan.tech/)
 
 ### FretFlow (projeto atual, em desenvolvimento)
 
@@ -34,14 +36,18 @@ Estúdio de prática para guitarristas que roda inteiro na máquina do usuário.
 
 Mais de 240 commits em dezembro. O repositório é privado porque o motor de transcrição é o diferencial do produto.
 
-## Projetos públicos
+## Projetos no ar
 
-| Projeto | O que é |
+Parte do código é privada. Nesses casos o link leva ao projeto funcionando.
+
+| Projeto | O que faz |
 | --- | --- |
+| [EstoqueZap](https://estoquezap.app.br) | Gestão de estoque pelo WhatsApp: movimentações por texto livre, fornecedores, pedidos de compra, importação de NF-e e painel de acompanhamento. |
+| [Plataforma Formação Continuada](https://plataforma-formacao.vercel.app) | Registro de presença e emissão de certificados para a rede pública, com regras de elegibilidade aplicadas no sistema. |
+| [Kern](https://kern-sable.vercel.app) · [código](https://github.com/AlanDev-br/Kern) | Integração com o Android Health Connect que distingue falta de permissão, falta de dados e falha de leitura. |
 | [pulse](https://github.com/AlanDev-br/pulse) | Monitor de falhas silenciosas (dead man's switch) com alertas no Telegram. Um binário em Go com SQLite. |
-| [Kern](https://github.com/AlanDev-br/Kern) | App pessoal em TypeScript. [Demo](https://kern-sable.vercel.app) |
-| [educaconsultoria](https://github.com/AlanDev-br/educaconsultoria) | Landing page em Next.js e TypeScript. [Demo](https://educaconsultoria.vercel.app) |
-| [ourocuritiba](https://github.com/AlanDev-br/ourocuritiba) | Site em PHP. [Demo](https://ourocuritiba.vercel.app) |
+| [educaconsultoria](https://educaconsultoria.vercel.app) · [código](https://github.com/AlanDev-br/educaconsultoria) | Landing page em Next.js e TypeScript. |
+| [ourocuritiba](https://ourocuritiba.vercel.app) · [código](https://github.com/AlanDev-br/ourocuritiba) | Site em PHP. |
 
 ## Tecnologias
 
