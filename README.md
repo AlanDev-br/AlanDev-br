@@ -61,4 +61,4 @@ Parte do código é privada. Nesses casos o link leva ao projeto funcionando.
 
 ## Contato
 
-Pelo [portfólio](https://www.portifolio-alan.tech/) você encontra LinkedIn, currículo em PDF e e-mail.
+[LinkedIn](https://www.linkedin.com/in/alan-nicholas-dev/) · [Portfólio](https://www.portifolio-alan.tech/), onde estão também o currículo em PDF e o e-mail.
