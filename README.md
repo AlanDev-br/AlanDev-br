@@ -2,7 +2,7 @@
 
 Full stack, produto e análise de negócios. Maceió, Brasil. Disponível para trabalho remoto.
 
-Construo sistemas ponta a ponta, da regra de negócio ao software em produção, com Next.js, Go e PostgreSQL. Minha base vem de operação real de ERP, e é isso que guia as decisões técnicas: começo pelo problema de quem usa.
+Construo sistemas ponta a ponta, da regra de negócio ao software em produção, com Next.js, Go, Python e PostgreSQL. Minha base vem de operação real de ERP, e é isso que guia as decisões técnicas: começo pelo problema de quem usa.
 
 [Portfólio](https://www.portifolio-alan.tech/)
 
@@ -28,11 +28,13 @@ Na edição de 2026: **7.517 usuários cadastrados**, **9.166 inscrições em 12
 
 Estúdio de prática para guitarristas que roda inteiro na máquina do usuário. A pessoa abre um vídeo, um áudio ou um link e o app transforma o solo em uma tablatura que dá para tocar e conferir.
 
-- **Transcrição de solo:** isola a guitarra do restante da música e escreve a tablatura com bends, slides, ligados e afinação detectada.
+- **Transcrição de solo com redes neurais:** isola a guitarra do restante da música e escreve a tablatura com bends, slides, ligados e afinação detectada. Redes próprias, treinadas por mim em PyTorch, corrigem altura, corda e duração das notas, e outra rede separa o solo do acompanhamento.
+- **Visão computacional:** lê o vídeo para localizar o braço, os trastes e a mão, e usa essa posição para decidir em qual corda e casa cada nota foi tocada.
 - **Validação medida:** o motor é avaliado contra referência independente e contra tabs reais, nunca na música em que foi ajustado. A tablatura só serve de gabarito se for confiável.
 - **Estudo sobre a tab:** velocidade sem alterar o tom, loop A/B com waveform, treino progressivo (aumenta o andamento a cada repetição limpa), metrônomo com contagem e braço interativo de seis cordas, com escalas e afinações alternativas.
 - **Sessões guiadas** que gravam dados de treino direto da interface de áudio.
-- **Arquitetura:** frontend em TypeScript, backend em Python, processamento local e licenças permissivas inventariadas.
+- **Backend em Python:** API em FastAPI com cerca de 300 módulos e 75 mil linhas, cobrindo separação de fontes, transcrição, digitação, auditoria das notas e laços de treino e avaliação. Roda em CPU, sem nuvem.
+- **Arquitetura:** frontend em TypeScript, processamento local e licenças permissivas inventariadas.
 
 Mais de 240 commits em dezembro. O repositório é privado porque o motor de transcrição é o diferencial do produto.
 
