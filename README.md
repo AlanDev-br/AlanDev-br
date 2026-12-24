@@ -14,11 +14,25 @@ Construo sistemas ponta a ponta, da regra de negócio ao software em produção,
 
 **1.952 contribuições em 2026**, sendo **294 commits só em dezembro**. A maior parte desse trabalho está em repositórios privados, por isso não aparece nos pins.
 
-## Em produção e em construção
+## Trabalho profissional e projeto atual
 
-**Sinpete, UFAL.** Plataforma de inscrições, avaliação de propostas, credenciamento e certificação, em operação na edição de 2026. Números publicados pela UFAL: 7.517 usuários cadastrados e 9.166 inscrições processadas em 12 chamadas. Defini o critério de credenciamento (até dois segundos por pessoa, no celular da equipe) e implementei o check-in por QR. [Demo sem login e estudo de caso](https://www.portifolio-alan.tech/)
+### Sinpete, UFAL (contratado)
 
-**FretFlow, projeto atual.** Estúdio local de prática de guitarra. A pessoa abre um vídeo, um áudio ou um link, o app isola a guitarra e transcreve o solo para tablatura tocável, com bends, slides, ligados e afinação detectada. Em volta da tab ficam velocidade sem mudar o tom, loop A/B, metrônomo e braço interativo. Frontend em TypeScript e Vite, backend em Python com FastAPI, e o motor é medido contra referência independente (GuitarSet), não na música em que foi ajustado. Repositório privado, em desenvolvimento.
+Fui contratado para construir a plataforma do Sinpete, da Universidade Federal de Alagoas, e hoje ela opera em produção: inscrições, avaliação de propostas, credenciamento e certificação. Na edição de 2026, números publicados pela UFAL: **7.517 usuários cadastrados** e **9.166 inscrições processadas em 12 chamadas**.
+
+Trabalhei da regra de negócio ao código. Levantei com a equipe como o evento funciona na prática, defini o critério de credenciamento (até dois segundos por pessoa, no celular da equipe) e implementei o check-in por QR. [Demo sem login](https://www.portifolio-alan.tech/)
+
+### FretFlow (projeto atual, em desenvolvimento)
+
+Estúdio de prática para guitarristas que roda inteiro na máquina do usuário. A pessoa abre um vídeo, um áudio ou um link e o app transforma o solo em uma tablatura que dá para tocar e conferir.
+
+- **Transcrição de solo:** isola a guitarra do restante da música e escreve a tablatura com bends, slides, ligados e afinação detectada.
+- **Validação medida:** o motor é avaliado contra referência independente e contra tabs reais, nunca na música em que foi ajustado. A tablatura só serve de gabarito se for confiável.
+- **Estudo sobre a tab:** velocidade sem alterar o tom, loop A/B com waveform, treino progressivo (aumenta o andamento a cada repetição limpa), metrônomo com contagem e braço interativo de seis cordas, com escalas e afinações alternativas.
+- **Sessões guiadas** que gravam dados de treino direto da interface de áudio.
+- **Arquitetura:** frontend em TypeScript, backend em Python, processamento local e licenças permissivas inventariadas.
+
+Mais de 240 commits em dezembro. O repositório é privado porque o motor de transcrição é o diferencial do produto.
 
 ## Projetos públicos
 
