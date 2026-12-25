@@ -24,19 +24,16 @@ Na edição de 2026: **7.517 usuários cadastrados**, **9.166 inscrições em 12
 
 [Resultados publicados pela UFAL](https://noticias.ufal.br/transparencia/noticias/2026/11/sinpete-nacional-2026-quase-6-mil-estudantes-visitaram-a-ufal-nos-dias-do-evento) · [Demo sem login e detalhes](https://www.portifolio-alan.tech/)
 
-### FretFlow (projeto atual, em desenvolvimento)
+### FretFlow (projeto atual)
 
-Estúdio de prática para guitarristas que roda inteiro na máquina do usuário. A pessoa abre um vídeo, um áudio ou um link e o app transforma o solo em uma tablatura que dá para tocar e conferir.
+Transcrição de solos de guitarra para tablatura, a partir de vídeo, áudio ou link. Roda local, em CPU.
 
-- **Transcrição de solo com redes neurais:** isola a guitarra do restante da música e escreve a tablatura com bends, slides, ligados e afinação detectada. Redes próprias, treinadas por mim em PyTorch, corrigem altura, corda e duração das notas, e outra rede separa o solo do acompanhamento.
-- **Visão computacional:** lê o vídeo para localizar o braço, os trastes e a mão, e usa essa posição para decidir em qual corda e casa cada nota foi tocada.
-- **Validação medida:** o motor é avaliado contra referência independente e contra tabs reais, nunca na música em que foi ajustado. A tablatura só serve de gabarito se for confiável.
-- **Estudo sobre a tab:** velocidade sem alterar o tom, loop A/B com waveform, treino progressivo (aumenta o andamento a cada repetição limpa), metrônomo com contagem e braço interativo de seis cordas, com escalas e afinações alternativas.
-- **Sessões guiadas** que gravam dados de treino direto da interface de áudio.
-- **Backend em Python:** API em FastAPI com cerca de 300 módulos e 75 mil linhas, cobrindo separação de fontes, transcrição, digitação, auditoria das notas e laços de treino e avaliação. Roda em CPU, sem nuvem.
-- **Arquitetura:** frontend em TypeScript, processamento local e licenças permissivas inventariadas.
+- **Backend:** Python 3.13, FastAPI, PyTorch, OpenCV, MediaPipe e FFmpeg. Cerca de 300 módulos e 75 mil linhas.
+- **Frontend:** React 19, TypeScript, Vite, Zustand e Web Audio, com testes em Vitest.
+- **Avaliação:** harness próprio de métricas e testes de regressão sobre o motor.
+- **Estudo:** velocidade sem alterar o tom, loop A/B, treino progressivo, metrônomo e braço interativo.
 
-Mais de 240 commits em dezembro. O repositório é privado porque o motor de transcrição é o diferencial do produto.
+Mais de 240 commits em dezembro. Repositório privado.
 
 ## Projetos no ar
 
